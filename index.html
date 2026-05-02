@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wedding Invitation — Romeo & Juliet</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Cinzel:wght@400;600&family=Jost:wght@200;300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- AUDIO -->
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/audio/2022/03/15/audio_5f5f1b6e3b.mp3" type="audio/mp3">
+</audio>
+
+<button id="musicBtn" aria-label="Toggle music">
+  <span class="music-icon">♪</span>
+</button>
+
+<!-- OPENING SCREEN -->
+<section id="opening">
+  <div class="opening-bg"></div>
+  <div class="opening-petals">
+    <span></span><span></span><span></span><span></span><span></span>
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+  <div class="opening-card">
+    <div class="opening-ornament top">✦ ── ── ── ── ── ── ✦</div>
+    <p class="opening-label">Dear,</p>
+    <h2 class="opening-name"><span id="guestName">Tamu Undangan</span></h2>
+    <p class="opening-sub">Anda diundang hadir dalam momen paling bermakna dalam hidup kami</p>
+    <div class="opening-ornament bottom">✦ ── ── ── ── ── ── ✦</div>
+    <button id="openBtn">
+      <span class="btn-text">Buka Undangan</span>
+      <span class="btn-icon">↓</span>
+    </button>
+  </div>
+</section>
+
+<!-- MAIN CONTENT -->
+<div id="mainContent">
+
+  <!-- HERO -->
+  <section class="hero parallax">
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal">
+      <p class="hero-pre">The Wedding Of</p>
+      <div class="hero-divider"><span></span><svg viewBox="0 0 40 20"><path d="M20 0 Q25 10 20 20 Q15 10 20 0Z" fill="currentColor"/></svg><span></span></div>
+      <h1 class="hero-names"><em>Romeo</em> <span>&</span> <em>Juliet</em></h1>
+      <div class="hero-divider"><span></span><svg viewBox="0 0 40 20"><path d="M20 0 Q25 10 20 20 Q15 10 20 0Z" fill="currentColor"/></svg><span></span></div>
+      <p class="hero-date">12 · 12 · 2026</p>
+    </div>
+    <div class="hero-scroll-hint">scroll ↓</div>
+  </section>
+
+  <!-- AYAT -->
+  <section class="section ayat-section reveal">
+    <div class="ayat-frame">
+      <div class="corner tl"></div>
+      <div class="corner tr"></div>
+      <div class="corner bl"></div>
+      <div class="corner br"></div>
+      <p class="ayat-arabic">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم</p>
+      <p class="ayat-text">"Dan di antara tanda-tanda kekuasaan-Nya ialah<br>Dia menciptakan untukmu pasangan dari jenismu sendiri,<br>agar kamu merasa tenang kepadanya."</p>
+      <p class="ayat-source">— QS. Ar-Rum: 21</p>
+    </div>
+  </section>
+
+  <!-- PROFIL MEMPELAI -->
+  <section class="section profile-section">
+    <div class="section-header reveal">
+      <p class="section-pre">Dengan penuh syukur kami</p>
+      <h2 class="section-title">Mempelai</h2>
+    </div>
+    <div class="profile-grid">
+      <div class="profile-card reveal">
+        <div class="profile-photo-wrap">
+          <div class="profile-photo-ring"></div>
+          <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?w=400&h=400&fit=crop&crop=face" alt="Romeo" class="profile-photo">
+          <div class="profile-floral"></div>
+        </div>
+        <div class="profile-info">
+          <h3 class="profile-name">Romeo</h3>
+          <p class="profile-parents">Putra dari</p>
+          <p class="profile-parents-name">Bapak Ahmad & Ibu Siti</p>
+        </div>
+      </div>
+
+      <div class="profile-ampersand reveal">
+        <span>&</span>
+      </div>
+
+      <div class="profile-card reveal">
+        <div class="profile-photo-wrap">
+          <div class="profile-photo-ring"></div>
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=400&h=400&fit=crop&crop=face" alt="Juliet" class="profile-photo">
+          <div class="profile-floral"></div>
+        </div>
+        <div class="profile-info">
+          <h3 class="profile-name">Juliet</h3>
+          <p class="profile-parents">Putri dari</p>
+          <p class="profile-parents-name">Bapak Budi & Ibu Ani</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section class="section countdown-section parallax reveal">
+    <div class="countdown-overlay"></div>
+    <div class="countdown-inner">
+      <p class="section-pre light">Menuju Hari Bahagia</p>
+      <h2 class="section-title light">Hitung Mundur</h2>
+      <div class="countdown-grid" id="countdownGrid">
+        <div class="countdown-box"><span id="cd-days">00</span><label>Hari</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box"><span id="cd-hours">00</span><label>Jam</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box"><span id="cd-mins">00</span><label>Menit</label></div>
+        <div class="countdown-sep">:</div>
+        <div class="countdown-box"><span id="cd-secs">00</span><label>Detik</label></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAIL ACARA -->
+  <section class="section event-section">
+    <div class="section-header reveal">
+      <p class="section-pre">Rangkaian</p>
+      <h2 class="section-title">Acara</h2>
+    </div>
+    <div class="event-grid">
+      <div class="event-card reveal">
+        <div class="event-icon">♦</div>
+        <h3 class="event-name">Akad Nikah</h3>
+        <p class="event-time">Sabtu, 12 Desember 2026</p>
+        <p class="event-time">08.00 – 10.00 WIB</p>
+        <div class="event-divider"></div>
+        <p class="event-venue">Masjid Al-Hikmah</p>
+        <p class="event-address">Jl. Mawar No. 12, Jakarta Selatan</p>
+        <a href="https://maps.google.com" target="_blank" class="event-map">Lihat Peta ↗</a>
+      </div>
+      <div class="event-card reveal">
+        <div class="event-icon">♦</div>
+        <h3 class="event-name">Resepsi</h3>
+        <p class="event-time">Sabtu, 12 Desember 2026</p>
+        <p class="event-time">11.00 – 14.00 WIB</p>
+        <div class="event-divider"></div>
+        <p class="event-venue">Gedung Grand Ballroom</p>
+        <p class="event-address">Jl. Melati No. 5, Jakarta Selatan</p>
+        <a href="https://maps.google.com" target="_blank" class="event-map">Lihat Peta ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="section gallery-section">
+    <div class="section-header reveal">
+      <p class="section-pre">Kenangan</p>
+      <h2 class="section-title">Galeri</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item tall">
+        <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=900&fit=crop" alt="Wedding">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1501901609772-df0848060b33?w=600&h=400&fit=crop" alt="Wedding">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?w=600&h=400&fit=crop" alt="Wedding">
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=600&h=400&fit=crop" alt="Wedding">
+      </div>
+    </div>
+  </section>
+
+  <!-- GIFT / HADIAH -->
+  <section class="section gift-section reveal">
+    <div class="section-header">
+      <p class="section-pre">Wedding</p>
+      <h2 class="section-title">Gift</h2>
+    </div>
+    <p class="gift-desc">Kehadiran dan doa restu Anda adalah hadiah terbesar bagi kami. Namun jika berkenan, Anda dapat memberikan hadiah melalui:</p>
+    <button id="giftBtn" class="btn-primary">Kirim Hadiah ♥</button>
+  </section>
+
+  <!-- WISHES / RSVP -->
+  <section class="section wish-section">
+    <div class="section-header reveal">
+      <p class="section-pre">Ucapan &amp; Kehadiran</p>
+      <h2 class="section-title">RSVP</h2>
+    </div>
+    <div class="wish-container reveal">
+      <form id="wishForm" class="wish-form">
+        <div class="form-group">
+          <label for="nama">Nama Lengkap</label>
+          <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+        </div>
+        <div class="form-group">
+          <label for="pesan">Ucapan & Doa</label>
+          <textarea id="pesan" placeholder="Sampaikan ucapan tulus Anda..." rows="4" required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="kehadiran">Konfirmasi Kehadiran</label>
+          <select id="kehadiran">
+            <option value="Hadir">✓ Saya akan hadir</option>
+            <option value="Tidak">✗ Mohon maaf, tidak dapat hadir</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary">Kirim Ucapan ♥</button>
+      </form>
+    </div>
+
+    <div id="stats" class="stats-bar reveal"></div>
+
+    <div id="wishList" class="wish-list"></div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer reveal">
+    <div class="footer-ornament">✦ ── ── ── ── ── ── ── ── ── ── ✦</div>
+    <h2 class="footer-title"><em>Romeo & Juliet</em></h2>
+    <div class="footer-photo-wrap">
+      <div class="footer-photo-border"></div>
+      <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&h=600&fit=crop" alt="Romeo & Juliet" class="footer-photo">
+    </div>
+    <p class="footer-date">12 · 12 · 2026</p>
+    <p class="footer-thanks">Terima kasih atas doa dan kehadiran Anda.<br>Semoga menjadi berkah bagi kita semua.</p>
+    <div class="footer-ornament">✦ ── ── ── ── ── ── ── ── ── ── ✦</div>
+  </footer>
+
+</div><!-- end mainContent -->
+
+<!-- POPUP GIFT -->
+<div id="giftPopup" role="dialog" aria-modal="true">
+  <div class="popup-overlay"></div>
+  <div class="popupContent">
+    <div class="corner tl"></div>
+    <div class="corner tr"></div>
+    <div class="corner bl"></div>
+    <div class="corner br"></div>
+    <button id="closePopup" class="popup-close" aria-label="Tutup">✕</button>
+    <h3>Wedding Gift</h3>
+    <p class="popup-sub">Transfer melalui rekening berikut:</p>
+
+    <div class="rek-card">
+      <p class="rek-bank">Bank BCA</p>
+      <p class="rek-name">A.n. Romeo</p>
+      <p class="rek-number" id="rek1">1234567890</p>
+      <button class="btn-copy" onclick="copyRek('rek1')">Salin Nomor</button>
+    </div>
+
+    <div class="rek-card">
+      <p class="rek-bank">Bank Mandiri</p>
+      <p class="rek-name">A.n. Juliet</p>
+      <p class="rek-number" id="rek2">0987654321</p>
+      <button class="btn-copy" onclick="copyRek('rek2')">Salin Nomor</button>
+    </div>
+  </div>
+</div>
+
+<script type="module" src="/js/script.js"></script>
+</body>
+</html>
